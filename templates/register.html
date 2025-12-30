@@ -1,0 +1,157 @@
+{% extends "home.html" %}
+
+{% block content %}
+
+    {% load crispy_forms_tags %}
+
+    <h1 style='text-align:center'> Registration Form</h1>
+    <form action="{% url "register" %}" method="post" style='width:500px; margin:auto;'>
+        {% csrf_token %}
+        {{form| crispy}}
+        <button class 'btn btn-primary' type="submit">Register</button>
+    </form>
+    {% endblock content %}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+{% comment %} {% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register</title>
+
+    <!-- INTERNAL CSS -->
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body{
+            height:100vh;
+            background: linear-gradient(135deg,#ff512f,#dd2476,#1fa2ff);
+            display:flex;
+            justify-content:center;
+            align-items:center;
+        }
+
+        .wrapper{
+            width:420px;
+            background:#fff;
+            padding:30px;
+            border-radius:15px;
+            box-shadow:0 20px 40px rgba(0,0,0,0.3);
+        }
+
+        .wrapper h1{
+            text-align:center;
+            margin-bottom:25px;
+        }
+
+        .user{
+            margin-bottom:15px;
+        }
+
+        .user input{
+            width:100%;
+            padding:12px;
+            border-radius:8px;
+            border:1px solid #ccc;
+            font-size:14px;
+        }
+
+        .user input:focus{
+            outline:none;
+            border-color:#dd2476;
+        }
+
+        .remember-me{
+            font-size:13px;
+            margin-bottom:15px;
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+        }
+
+        .btn{
+            width:100%;
+            padding:12px;
+            border:none;
+            border-radius:8px;
+            background:linear-gradient(90deg,#ff512f,#dd2476);
+            color:#fff;
+            font-size:16px;
+            cursor:pointer;
+        }
+
+        .btn:hover{
+            opacity:0.9;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="wrapper">
+    <form method="post" autocomplete="off">
+        {% csrf_token %}
+        <h1>Register</h1>
+
+        <div class="user">
+            <input type="text" placeholder="Full Name" required>
+        </div>
+
+        <div class="user">
+            <input type="email" placeholder="Email" required>
+        </div>
+
+        <div class="user">
+            <input type="text" placeholder="Username" required>
+        </div>
+
+        <div class="user">
+            <input type="password" placeholder="Password" required>
+        </div>
+
+        <div class="user">
+            <input type="password" placeholder="Confirm Password" required>
+        </div>
+
+        <div class="remember-me">
+            <label>
+                <input type="checkbox" required> Agree to Terms
+            </label>
+        </div>
+
+        <button class="btn" type="submit">Register</button>
+    </form>
+</div>
+
+</body>
+</html> {% endcomment %}

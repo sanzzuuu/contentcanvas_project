@@ -1,0 +1,19 @@
+{% extends "home.html" %}
+
+{% block content %}
+<h2 style="font-size:40px;">Category Name:  {{ Category.category_name }}</h2>
+<div  style="margin:30px">
+{% if  articles %}
+{% for i in articles %}
+    <div class="article">
+      <h2 style="font-size:30px;">{{ i.title }}</h2>
+      <p style="font-size:25px;">{{ i.detail_desc }}</p>
+    </div>
+
+  {% endfor %}
+
+      {% else %}
+      <h1>NO ARTICLE PRESENT IN THIS PAGE...</h1>
+{% endif %}
+</div>
+{% endblock content %}
